@@ -9,4 +9,4 @@ App.js
   * Is there a better way of positioning API calls in the file structure?
 
 **Look at naming!**
-This project has several component names / method names / variables that are similar and not clear. Renaming needed.
+This project has several component names / method names / variables that are similar and not clear, eg bookList, bookFind, bookForm, bookRequest, bookSearch, printer etc. Renaming needed.
